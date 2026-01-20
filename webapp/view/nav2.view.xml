@@ -1,0 +1,25 @@
+<mvc:View controllerName="com.likhitha.project1.project1.controller.nav2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+  <Page id="page2" title="Profile1">
+    <content>
+      <VBox id="_IDGenVBox1" class="sapUiSmallMargin">
+        <Title id="_IDGenTitle1" text="Profile Page"/>
+        <Text id="_IDGenText1" text="This is Nav 2 page"/>
+        
+    
+        <RadioButtonGroup id="gender" columns="2" class="sapUiSmallMarginTop">
+          <buttons>
+            <RadioButton id="genderMale" text="Male"/>
+            <RadioButton id="genderFemale" text="Female"/>
+          </buttons>
+        </RadioButtonGroup>
+        
+        <Button id="_IDGenButton1" text="Back" type="Emphasized"
+          class="sapUiSmallMarginTop" press="onNavBack"/>
+        <Button id="_IDGenButton12" text="Home page" type="Emphasized"
+          class="sapUiSmallMarginTop" press="onNavBack2"/>
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>

@@ -1,0 +1,18 @@
+<mvc:View controllerName="com.likhitha.project1.project1.controller.nav1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="Profile">
+    <content>
+            <VBox id="_IDGenVBox11" class="sapUiSmallMargin">
+                <Title id="_IDGenTitle11" text="Profile Page"/>
+                <Text id="_IDGenText11" text="Aspiring SAP Production Planning (PP) Consultant with a strong foundation in manufacturing workflows
+and supply chain integration within SAP S/4HANA. Skilled in configuring Material Master, BOM, Work
+Centers, Routing, MRP, and Production Orders. Passionate about optimizing production cycles and
+collaborating on digital transformation initiatives." />
+               <CheckBox id="checkProfile" text="Confirm Profile Info" />
+                <Button id="_IDGenButton11" text="Next Page" type="Emphasized"  class="sapUiSmallMarginTop" press="onNavigation" />
+                <Button id="_IDGenButton112" text="Home Page" type="Emphasized"  class="sapUiSmallMarginTop" press="onNavBack1" />
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
